@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+src/agent_turn_counter/__init__.py
+src/agent_turn_counter/core.py
+src/agent_turn_counter/py.typed
+src/agent_turn_counter.egg-info/PKG-INFO
+src/agent_turn_counter.egg-info/SOURCES.txt
+src/agent_turn_counter.egg-info/dependency_links.txt
+src/agent_turn_counter.egg-info/top_level.txt
+tests/test_agent_turn_counter.py
